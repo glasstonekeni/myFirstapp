@@ -1,0 +1,72 @@
+<div class="container">
+
+    <div class="wrapper">
+
+        <div class="images">
+            <div class="para">
+                <p>Good Food <br> Brings Good Mood</p>
+            </div>
+        </div>
+
+        <div class="food">
+
+            <p>What Food Would You Like To Eat?</p>
+
+            <div class="foods">
+                 @for (food of menu; track food.foodname){
+                    <div class="biriyani">
+                        <img class="foodimage" src="{{food.foodimage}}" alt="">
+                    <p>{{food.foodname}}</p>
+                </div>
+                
+                 }
+                
+            </div>
+
+            <section class="restaurant">
+                @for (item of product; track item.cardtitle) {
+
+                <div class="cat" *ngIf="item.image">
+           <!-- <div class="cat" *ngIf="item.image; else noImage "> -->
+
+  <!-- <mat-card-header>
+    <div mat-card-avatar class="example-header-image"></div>
+    <mat-card-title>{{item.cardtitle}}</mat-card-title>
+    <mat-card-subtitle>{{item.subtitle}}</mat-card-subtitle>
+  </mat-card-header> -->
+  <img mat-card-image width="100%" src="{{item.image}}" alt="Photo of a Shiba Inu">
+  <mat-card-content>
+    <p>Pizza palace</p>
+    <p>fast food</p>
+    <p>Free </p>
+  </mat-card-content>
+    <button matButton>LIKE</button>
+    <button matButton>SHARE</button>
+
+                </div>
+                <!-- <ng-template #noImage>
+    <div class="cat">
+        No image available
+    </div>
+</ng-template> -->
+
+            }
+
+            </section>
+
+            
+        </div>
+
+        <section class="ban">
+            @for (banner of hotel; track banner.offer){
+            <div class="banners">
+                 
+                    <div class="imgg">
+                        <img class="offer" width="100%" src="{{banner.offer}}" alt="">
+                    <p>{{banner.bannarname}}</p>
+                </div>   
+            </div>
+        }
+        </section>
+    </div>
+</div>

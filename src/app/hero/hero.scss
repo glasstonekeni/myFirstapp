@@ -1,0 +1,40 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.images{
+    border: 1px solid green;
+    height: 60vh;
+    background-image: url("/hero.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size:cover ;
+    // margin-top: 100px;
+}
+.cat{
+    width: 100%;
+}
+
+.restaurant{
+    display: grid;
+    grid-template-columns: 18% 18% 18% 18% 18%;
+    gap: 20px;
+}
+.foods{
+    display: grid;
+    grid-template-columns: 10% 10% 10% 10% 10% 10% 10% 10% 10% 10%;
+    gap: 20px;
+}
+.foodimage{
+    width: 100%;
+}
+.ban{
+    display: grid;
+    grid-template-columns: 30% 30% 30% ;
+    gap: 10px;
+}
+.banners{
+    width: 100%;
+}

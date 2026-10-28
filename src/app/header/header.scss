@@ -1,0 +1,120 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+  position: fixed;
+  top: 0;
+
+  background-color: white;
+}
+.wrapper{
+  display: flex;
+  align-items: center;
+}
+
+.image{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.image img{
+    width: 8%;
+}
+.location {
+  position: relative;
+  display: inline-block;
+  right: 700px;
+}
+.location svg {
+  position: absolute;
+  left: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+  color: #222;
+  z-index: 1;
+}
+.location select {
+  width: 170px;
+  height: 36px;
+  padding: 0 35px 0 40px;
+  appearance: none;
+  border: 2px solid #222;
+  border-radius: 9px;
+  background-color: white;
+  font-size: 16px;
+  cursor: pointer;
+
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+}
+.search-box {
+  display: flex;
+  align-items: center;
+  width: 600px;
+  height: 42px;
+  padding: 4px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #fff;
+  gap: 8px;
+  position: relative;
+  right: 500px;
+}
+.search-box > svg {
+  color: #888;
+  margin-left: 8px;
+  flex-shrink: 0;
+}
+.search-box input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  background: transparent;
+}
+.search-box button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 34px;
+  border: none;
+  border-radius: 5px;
+  background: #1769e0;
+  color: white;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+.help{
+    border: 1px solid blue;
+    width: 60px;
+    padding: 7px 10px;
+    padding-left: 14px;
+    border-radius: 10px;
+    position: relative;
+    right: 50px;
+}
+.cart{
+  position: relative;
+  right: 30px;
+}
+.person{
+  font-size: 10px;
+}
+.login{
+    border: 1px solid blue;
+    width: 80px;
+    padding: 1px 10px;
+    padding-left: 14px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    right: 10px;
+}

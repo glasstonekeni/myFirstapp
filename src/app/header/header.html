@@ -1,0 +1,46 @@
+<section class="container">
+  <div class="wrapper">
+
+    <div class="image">
+      <img src="/img.png" alt="img">
+    </div>
+
+    <div class="location">
+      
+      <svg lucideMapPin [size]="22"></svg>
+      <select name="location" id="location">
+        <option value="nagarcoil">Nagarcoil</option>
+        <option value="marthandam">Marthandam</option>
+        <option value="karungal">Karungal</option>
+        <option value="colachel">Colachel</option>
+      
+      </select>
+    </div>
+    
+    <div class="search-box">
+      
+      <svg lucideSearch [size]="18"></svg>
+      <input type="text" placeholder="Search for restaurants and food..."/>
+      <button type="button">
+        <svg lucideSearch [size]="18"></svg>
+      </button>
+    
+    </div>
+    
+    <div class="help">
+      <p>Help</p>
+    </div>
+    
+    <div class="cart">
+  <mat-icon matBadge={{count}}>home</mat-icon>
+    </div>
+
+    <div class="">
+      
+      <button matButton="filled" >login</button>
+    
+    </div>
+
+
+  </div>
+</section>
