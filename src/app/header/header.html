@@ -1,13 +1,13 @@
 <section class="container">
   <div class="wrapper">
 
-    <div class="image">
-      <img src="/img.png" alt="img">
+    <div class="logo" (click)="home()">
+      <img src="logo.png" alt="img">
     </div>
 
     <div class="location">
       
-      <svg lucideMapPin [size]="22"></svg>
+       <mat-icon>location_on</mat-icon>
       <select name="location" id="location">
         <option value="nagarcoil">Nagarcoil</option>
         <option value="marthandam">Marthandam</option>
@@ -27,20 +27,34 @@
     
     </div>
     
-    <div class="help">
-      <p>Help</p>
-    </div>
-    
     <div class="cart">
-  <mat-icon matBadge={{count}}>home</mat-icon>
-    </div>
-
-    <div class="">
       
-      <button matButton="filled" >login</button>
-    
-    </div>
+  <svg lucideShoppingCart [size]="28" color="#1957bd"></svg>
+<h4>{{cartService.cartCount()}}</h4>
 
+    <!-- <div class="heart-icon">
+      <i class="fa-regular fa-heart"></i>
+       <h4>{{ cartService.favcount() }}</h4>
+     </div> --> 
+    <div class="heart-icon">
+  <i class="fa-regular fa-heart"></i>
+  <span>{{ cartService.favCount() }}</span>
+</div>
+</div>
+    
+    
+    
+    @if(userData){
+      <P class="welcome">Welcome, {{userData.username}}</P>
+      <i class="fa fa-sign-out" (click)="logout()" aria-hidden="true"></i>
+    }@else{
+      <button  matButton="filled" class="login-btn" (click)="openDialog()">
+      <mat-icon>person</mat-icon>
+      <span>Login / Sign Up</span>
+    </button>
+    }
+    
 
   </div>
 </section>
+

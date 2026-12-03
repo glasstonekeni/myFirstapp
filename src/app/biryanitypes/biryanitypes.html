@@ -1,0 +1,74 @@
+<section class="conatainer">
+    <div class="wrapper">
+
+        <div class="bannar">
+            <div class="both">
+                <p class="name">{{dishname}}</p><br>
+            <p class="aboutdish">{{about}}</p>
+            </div>
+        </div>
+
+        <div class="home">
+            <div class="up">
+                <p class="homee"><i class="fa fa-home" aria-hidden="true"></i></p>
+                <p>></p>
+                <p>Menu</p>
+                <p>></p>
+                <p>Biriyani</p>
+            </div>
+        </div>
+
+        <div class="section">
+
+            <div class="type">
+                <p class="boxx"><i class="fa-solid fa-bowl-food iconone"></i> {{alltype}}</p>
+                <p class="box"><i class="fa-solid fa-utensils icontwo"></i> {{typeone}}</p>
+                <p class="box"><i class="fa-solid fa-utensils icontwo"></i> {{typetwo}}</p>
+                <p class="box"><i class="fa-solid fa-utensils icontwo"></i> {{typethree}}</p>
+                <p class="box"><i class="fa-solid fa-utensils icontwo"></i> {{typefour}}</p>
+                <p class="boxxx"><i class="fa-regular fa-star iconsix"></i> {{typefive}}</p>
+            </div>
+            <div class="sort">
+                <p>Sort by: Popular <i class="fa-solid fa-chevron-down"></i></p>
+            </div>
+        </div>
+        <div class="types">
+                
+                @for (item of product; track item.cardtitle) {
+
+                <div class="biryani">
+                    
+                    <!-- <div class="fav">
+                        <p class="time">25 mins</p>
+                        <mat-icon>favorite_border</mat-icon>
+                    </div> -->
+
+                    <!-- <div class="all"> -->
+                        
+                    <img class="restaurantimg" mat-card-image width="100%" src="{{item.image}}" alt="Photo of a Shiba Inu">
+                    
+                    <div class="details">
+                        
+                        <div class="star">
+                            <p class="foodnamee">{{item.cardtitle}}</p>
+                            <span style="font-weight: 600;">⭐ 4.5</span>
+                        </div>
+                        <p class="type">{{item.delivery}}</p>
+                         
+                        <div class="amount">
+                            <p class="foodname">{{item.free}} </p>
+                            
+        
+                        </div>
+                        <div class="last">
+                            <p class="am">{{item.min}}</p>
+                            <button class="bt"><i class="fa-solid fa-cart-shopping"></i>  Add</button>
+                        </div>
+                    </div>
+                    </div>
+                <!-- </div> -->
+            }
+        </div>
+    </div>
+    
+</section>

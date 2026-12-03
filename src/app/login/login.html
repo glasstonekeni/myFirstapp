@@ -1,0 +1,97 @@
+<section class="container">
+  <div class="wrapper">
+
+    <button class="close-btn" type="button" (click)="closeDialog()">
+      <mat-icon>close</mat-icon>
+    </button>
+
+    <!-- Heading -->
+    <div class="heading">
+      <p class="welcome">Welcome <span>Back!</span></p>
+      <p class="journey">Login to continue your food journey</p>
+    </div>
+
+    <!-- Login form -->
+    <form [formGroup]="validationForm" (ngSubmit)="submitForm()">
+
+      <div class="verification">
+
+        <!-- Username -->
+        <div class="inputdiv">
+          <div class="input-box">
+            <mat-icon>person</mat-icon>
+            <input
+              type="text"
+              placeholder="Enter your Username"
+              formControlName="username">
+          </div>
+
+          @if (validationForm.get('username')?.touched &&
+               validationForm.get('username')?.invalid) {
+            <small class="error">
+              @if(validationForm.get('username')?.errors?.['required']) {
+                Username is required
+              } @else if(validationForm.get('username')?.errors?.['minlength']) {
+                Username must contain at least 3 characters
+              }
+            </small>
+          }
+        </div>
+
+        <!-- Email -->
+        <div class="inputdiv">
+          <div class="input-box">
+            <mat-icon>mail</mat-icon>
+            <input
+              type="email"
+              placeholder="Enter your Email"
+              formControlName="email">
+          </div>
+
+          @if (validationForm.get('email')?.touched &&
+               validationForm.get('email')?.invalid) {
+            <small class="error">
+              @if(validationForm.get('email')?.errors?.['required']) {
+                Email is required
+              } @else if(validationForm.get('email')?.errors?.['email']) {
+                Please enter a valid email
+              }
+            </small>
+          }
+        </div>
+
+        <!-- Phone number -->
+        <div class="inputdiv">
+          <div class="input-box">
+            <mat-icon>phone</mat-icon>
+            <input
+              type="tel"
+              placeholder="Enter your Phone Number"
+              formControlName="mobilenumber">
+          </div>
+
+          @if (validationForm.get('mobilenumber')?.touched &&
+               validationForm.get('mobilenumber')?.invalid) {
+            <small class="error">
+              @if(validationForm.get('mobilenumber')?.errors?.['required']) {
+                Phone number is required
+              } @else if(validationForm.get('mobilenumber')?.errors?.['pattern']) {
+                Enter a valid 10-digit phone number
+              }
+            </small>
+          }
+        </div>
+
+      </div>
+
+      <!-- Login button -->
+      <button class="loginbtn" type="submit">
+        Login
+        <mat-icon>arrow_forward</mat-icon>
+      </button>
+
+    </form>
+
+
+  </div>
+</section>
